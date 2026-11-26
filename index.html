@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#363f52"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="format-detection" content="telephone=no"><title>سامانه جستجوی اعضای نظام پزشکی</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="app">
+<header class="top" dir="rtl"><div class="nav wrap"><img class="brand" src="assets/images/image-5f267ac61f86.png" alt="لوگو"><button class="mobile-menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false">☰</button><nav aria-label="منوی اصلی"><a href="#" data-page="search"><i class="fa-icon home" aria-hidden="true"></i><span>سازمان نظام پزشکی</span></a><a href="#" data-page="search"><i class="fa-icon search" aria-hidden="true"></i><span>جستجوی اعضا</span></a><a href="#" data-page="results"><i class="fa-icon users" aria-hidden="true"></i><span>فهرست اعضا</span></a><a href="#" data-page="profile"><i class="fa-icon user" aria-hidden="true"></i><span>پروفایل عضو</span></a></nav></div></header>
+<main class="wrap" dir="rtl">
+<section class="page-title" dir="rtl"><h1 id="pageHeading">سامانه جستجوی اعضای نظام پزشکی</h1><div id="crumb"></div></section>
+<section id="searchPage" class="page" dir="rtl">
+ <div class="search-layout">
+  <article class="search-card"><div class="card-head" data-edit="formTitle">جستجو اعضای نظام پزشکی</div>
+   <form id="searchForm" class="form-grid" dir="rtl">
+    <input class="field" placeholder="نام" aria-label="نام"><input class="field" placeholder="نام خانوادگی" aria-label="نام خانوادگی">
+    <div class="gender"><label><input type="radio" name="gender" value="all" checked> همه</label><label><input type="radio" name="gender" value="female"> خانم</label><label><input type="radio" name="gender" value="male"> آقا</label></div><input class="field" id="medicalNumber" placeholder="شماره نظام پزشکی" value="" inputmode="numeric" aria-label="شماره نظام پزشکی" autocomplete="off">
+    <input class="field full" placeholder="رشته" value="">
+    <input class="field" placeholder="شهر" value=""><input class="field" placeholder="خیابان، محله..." value="">
+    <button class="search-btn full" type="submit">جستجو</button>
+   </form>
+  </article>
+  <aside class="help-text"><p>برای جستجو و مشاهده اطلاعات حرفه‌ای اعضا جامعه پزشکی (پزشکان، دندانپزشکان، داروسازان، ماماها، علوم آزمایشگاهی، تغذیه و...) می‌توانید از این فرم استفاده نمایید.</p><b>نکات:</b><ul><li>در فیلدهای «رشته تخصصی» و «شهر» می‌توانید یکی از موارد پیشنهادی را انتخاب نمایید.</li><li>در فیلد آدرس، صرفاً کافی است بخشی از آدرس موردنظر را وارد نمایید.</li><li>حداکثر ۱۰۰ نتیجه در هر جستجو قابل دریافت است. با افزایش جزئیات جستجو، نتایج دقیق‌تر قابل دریافت است.</li><li>شما حداکثر می‌توانید ۵ جستجو در هر ۱۵ دقیقه انجام دهید.</li></ul></aside>
+ </div>
+</section>
+<section id="resultsPage" class="page hidden" dir="rtl">
+ <div class="results-card"><div class="section-caption">نتایج<br><strong>جستجو</strong></div>
+  <div class="result-banner"><span>⌕ تعداد ۱ نتیجه برای رشته تخصصی: دکتری حرفه‌ای دندانپزشکی، شماره نظام پزشکی: ۲۰۸۱۱۰، جنسیت: مرد</span><button type="button" class="link-btn" data-page="search">▧ تغییر جستجو</button></div>
+  <div class="table-tools"><span>فیلتر نتایج:</span><span>نمایش &nbsp; ۱۰ &nbsp; آیتم به ازای هر صفحه</span></div>
+  <div class="table-scroll"><table><thead><tr><th>نام</th><th>نام خانوادگی</th><th>شماره نظام پزشکی</th><th>رشته تحصیلی</th><th>شهر</th><th>نوع عضویت</th><th>پروفایل</th></tr></thead><tbody><tr><td>علی</td><td>جعفری</td><td>۲۰۸۱۱۰</td><td>دکتری حرفه‌ای دندانپزشکی</td><td>همدان-ملایر</td><td>دندانپزشکی</td><td><button class="profile-btn" data-page="profile">نمایش پروفایل</button></td></tr></tbody></table></div>
+  <div class="pagination"><span>صفحه ۱ از ۱</span><b>۱</b></div><div class="back-row"><button class="back-btn" data-page="search">بازگشت به صفحه جستجو</button></div>
+ </div>
+</section>
+<section id="profilePage" class="page hidden" dir="rtl">
+ <div class="profile-hero"><div class="hero-copy"><h2>دکتر علی جعفری</h2><p>دکتری حرفه‌ای دندانپزشکی</p><p>شماره نظام پزشکی: ۲۰۸۱۱۰</p></div><img src="assets/images/image-a74b7368dbe5.jpg" class="member-photo" alt="تصویر عضو"><div class="waves"></div></div>
+ <div class="profile-columns">
+  <div class="profile-main">
+   <article class="white-panel"><h3>✹ &nbsp; مجوزهای صلاحیت حرفه‌ای (پروانه)</h3><div class="license-list"><div class="license-row"><b>شهر مجاز پروانه</b><span>استان همدان، شهرستان ملایر، شهر ملایر</span></div><div class="license-row"><b>نوع پروانه</b><span>پروانه طبابت</span></div><div class="license-row"><b>مدرک مربوطه</b><span>دکتری حرفه‌ای - دندانپزشکی</span></div><div class="license-row"><b>تاریخ انقضا</b><span>۱۴۰۶/۰۹/۰۱</span></div><div class="license-row"><b>استعلام درگاه مجوزها</b><span></span></div></div><img src="assets/images/image-89fbe8da2187.png" class="active-stamp" alt="فعال"><img src="assets/images/image-f602a242dc7d.png" class="qr" alt="QR Code"></article>
+   <article class="white-panel"><h3>✹ &nbsp; مجوزهای تبلیغات</h3><div class="alert-red">هیچ مجوز تبلیغاتی برای این عضو ثبت نشده است.</div></article>
+   <article class="white-panel"><h3>▣ &nbsp; اطلاعات عضویت</h3><div class="license-row"><b>نوع عضویت</b><span>دندانپزشکی</span></div></article>
+  </div>
+  <aside class="profile-side"><div class="dark-tile"><div class="bank-icon">🏛</div><b>آخرین مدرک تحصیلی</b><small class="degree-name">دکتری حرفه‌ای دندانپزشکی</small></div><div class="white-panel"><h3>🏛 &nbsp; مدارک تحصیلی</h3><p>دکتری حرفه‌ای دندانپزشکی</p></div></aside>
+ </div>                                                                                                                 
+</section>                                                                                                              </main>
+<footer class="footer" dir="rtl"><div class="wrap footer-grid"><section><h4>سامانه جستجوی اعضای سازمان نظام پزشکی کشور نسخه ۲.۰</h4><p>این سامانه با هدف تسهیل در یافتن اعضای جامعه پزشکی، دسترسی به اطلاعات حرفه‌ای آنان و اطمینان خاطر از دارا بودن مجوزهای لازم برای ارائه خدمات حرفه‌ای (مانند پروانه طبابت و...) در راستای اجرای قانون انتشار و دسترسی آزاد به اطلاعات مصوب جلسه علنی مورخ ۱۳۸۷/۱۱/۰۶ مجلس شورای اسلامی و آیین‌نامه اجرایی قانون انتشار و دسترسی آزاد به اطلاعات مصوب ۱۳۸۸/۰۸/۲۱ ایجاد شده است.</p></section><section><h4>خدمات ویژه اعضا</h4><p>بیمه خدمات درمان تکمیلی ایران<br>واحد وام<br>کارایی این سینا<br>صندوق تعاون و رفاه</p></section><section><h4>پیوندهای مفید</h4><p>پرتال اطلاعات پژوهشی پزشکی کشور<br>وزارت بهداشت درمان و آموزش پزشکی<br>سازمان پزشکی قانونی<br>وزارت علوم تحقیقات و فناوری</p></section><section><h4>اطلاعات تماس</h4><p>خیابان کارگر شمالی، بالاتر از جلال آل احمد<br>info@irimc.org</p><div class="social">●　◎　◉　➤</div></section></div><div class="copyright">© کلیه حقوق برای سازمان نظام پزشکی کشور محفوظ است</div></footer>
+<button class="settings-fab" id="settingsOpen" title="تنظیمات">⚙</button>
+</div>
+<div class="loading hidden" id="loading"><div class="loading-box"><img src="assets/images/image-7df4a8a1a61c.gif" alt=""><span>در حال بارگذاری</span></div></div>
+<div class="modal-shade hidden" id="errorModal"><div class="error-modal"><div class="error-symbol">×</div><h3>خطا</h3><p>لطفاً حداقل یک مورد صحیح را وارد کنید.</p><button id="errorClose">تایید</button></div></div>
+<div class="modal-shade hidden" id="settingsModal"><div class="settings-panel" dir="rtl"><button class="close-x" id="settingsClose">×</button><h2>تنظیمات صفحه</h2><label>صفحه موردنظر<select id="settingsPage"><option value="search">صفحه جستجو</option><option value="results">صفحه نتایج</option><option value="profile">صفحه پروفایل</option></select></label><label>عنوان صفحه<input id="settingTitle"></label><label>عنوان کارت جستجو<input id="settingCardTitle"></label><label>نام نمایشی عضو<input id="settingMemberName"></label><label>اندازه فونت (پیکسل)<input type="number" id="settingFont" min="10" max="30"></label><label>رنگ اصلی<input type="color" id="settingPrimary"></label><label>تغییر لوگو<input type="file" id="settingLogo" accept="image/*"></label><label>متن دکمه جستجو<input id="settingSearchText"></label><div class="settings-actions"><button id="settingsSave">ذخیره تنظیمات</button><button id="settingsReset" class="reset">بازگردانی</button></div><p class="settings-note">تنظیمات هر صفحه جداگانه در همین مرورگر ذخیره می‌شود.</p></div></div>
+
+
+
+
+
+<!-- ساختار چندفایلی: فایل‌های CSS، JavaScript، تصاویر و فونت‌ها در پوشه assets قرار دارند. -->
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body></html>
